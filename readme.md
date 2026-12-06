@@ -1,5 +1,10 @@
 # Pokerom Trader - Pokémon Save File Trading GUI
 
+> [!NOTE]
+> **This project is not currently in active development.** It supports Gen 1 and Gen 2 only in its current form.
+>
+> Check out **[sonofskywalker3/pokerom-trader](https://github.com/sonofskywalker3/pokerom-trader)** for Gen 3/4 support, Pal Park and forward transfers, box management, bug fixes and ongoing development!
+
 ![main_menu](https://github.com/savaughn/pokerom-trader/assets/25937456/78ef12ba-b04c-471d-a1b2-36bc55ab731e)
 
 #
